@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PicLingo</string>
+    <string name="title_activity_main">PicLingo</string>
+    <string name="package_name">com.songchiwang.piclingo</string>
+    <string name="custom_url_scheme">com.songchiwang.piclingo</string>
+</resources>

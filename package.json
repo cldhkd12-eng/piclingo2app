@@ -1,0 +1,19 @@
+{
+  "name": "piclingo",
+  "version": "1.0.0",
+  "description": "PicLingo AI Travel Translator",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.4.0",
+    "@capacitor/cli": "^8.4.0",
+    "@capacitor/core": "^8.4.0",
+    "@google/genai": "^2.8.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
